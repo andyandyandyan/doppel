@@ -1057,7 +1057,7 @@
 },
   {
     "date": "2026-12-08",
-    "title": "New Yorker writers, past and present",
+    "title": "'new yorker' writers, past and present",
     "phrase1": "ROGER ANGELL",
     "phrase2": "RONAN FARROW"
 },
@@ -1090,5 +1090,47 @@
     "title": "men with birds' names",
     "phrase1": "GOOSE GOSSAGE",
     "phrase2": "STEPHEN CRANE"
+},
+  {
+    "date": "2026-12-14",
+    "title": "james bonds",
+    "phrase1": "TIMOTHY DALTON",
+    "phrase2": "PIERCE BROSNAN"
+},
+  {
+    "date": "2026-12-15",
+    "title": "green characters",
+    "phrase1": "ELPHABA",
+    "phrase2": "RAPHAEL"
+},
+  {
+    "date": "2026-12-16",
+    "title": "campus spots",
+    "phrase1": "FRATERNITY ROW",
+    "phrase2": "FACULTY LOUNGE"
+},
+  {
+    "date": "2026-12-17",
+    "title": "contemporary california politicians",
+    "phrase1": "KEVIN MCCARTHY",
+    "phrase2": "XAVIER BECERRA"
+},
+  {
+    "date": "2026-12-18",
+    "title": "unscripted tv spinoffs",
+    "phrase1": "LOVE ISLAND ALL STARS",
+    "phrase2": "CELEBRITY BIG BROTHER"
+},
+  {
+    "date": "2026-12-19",
+    "title": "holiday must-watches",
+    "phrase1": "THE NIGHTMARE BEFORE CHRISTMAS",
+    "phrase2": "HOW THE GRINCH STOLE CHRISTMAS"
+},
+  {
+    "date": "2026-12-20",
+    "title": "much watched in november, maybe",
+    "phrase1": "CAMPAIGN ADS",
+    "phrase2": "FALL FOLIAGE"
 }
 ]
